@@ -45,3 +45,7 @@ The live endpoint and manifest/configuration were tested locally against the Age
 ## License
 
 MIT applies to the integration files here, not the PickHash service, brand assets, third-party data, or trademarks.
+
+## Service policies and support
+
+The hosted service is governed by [PickHash Terms](https://pickhash.com/terms) and [Privacy Policy](https://pickhash.com/privacy). Report integration issues in this repository's issue tracker. The plugin does not require a PickHash account or API key.
